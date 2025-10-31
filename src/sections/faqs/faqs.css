@@ -1,0 +1,38 @@
+.faqs__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.faqs__container .faq__card {
+    cursor: pointer;
+}
+
+.faq__question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq__icon {
+    background: transparent;
+    font-size: 1.5rem;
+}
+
+.faq__answer {
+    transition: var(--transition);
+}
+
+.faq__answer p {
+    margin-top: 1.5rem;
+}
+
+/* MEDIA QUERIES (phones) */
+@media screen and (max-width:600px) {
+    .faqs__container {
+        grid-template-columns: 1fr;
+    }
+
+}
